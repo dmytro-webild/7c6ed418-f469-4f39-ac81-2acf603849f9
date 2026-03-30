@@ -63,7 +63,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Our Philosophy"
       description="We believe baking is an art form that brings people together through shared flavors."
-      imageSrc="http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg?_wi=3"
       mediaAnimation="slide-up"
       bulletPoints={[
         {

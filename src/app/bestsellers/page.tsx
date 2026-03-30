@@ -29,9 +29,9 @@ export default function BestsellersPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             products={[
-              { id: "b1", name: "Signature Sourdough", price: "$8.00", rating: 5, reviewCount: "200", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", brand: "Bakery" },
+              { id: "b1", name: "Signature Sourdough", price: "$8.00", rating: 5, reviewCount: "200", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=1", brand: "Bakery" },
               { id: "b2", name: "Almond Croissant", price: "$4.50", rating: 5, reviewCount: "300", imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg", brand: "Bakery" },
-              { id: "b3", name: "Bagels", price: "$3.00", rating: 4, reviewCount: "150", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", brand: "Bakery" }
+              { id: "b3", name: "Bagels", price: "$3.00", rating: 4, reviewCount: "150", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=2", brand: "Bakery" }
             ]}
           />
         </div>

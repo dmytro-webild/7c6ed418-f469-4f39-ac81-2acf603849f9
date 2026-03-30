@@ -31,6 +31,7 @@ export default function LandingPage() {
               { name: "Menu", id: "/menu" },
               { name: "About", id: "/about" },
               { name: "Contact", id: "/contact" },
+              { name: "Cart", id: "/cart" },
             ]}
           />
         </div>
@@ -87,7 +88,7 @@ export default function LandingPage() {
           <FooterBaseCard
             logoText="Golden Crust Bakery"
             columns={[
-              { title: "Bakery", items: [{ label: "Order Online", href: "/menu" }, { label: "Gallery", href: "/#testimonials" }] },
+              { title: "Bakery", items: [{ label: "Order Online", href: "/menu" }, { label: "Gallery", href: "/#testimonials" }, { label: "Cart", href: "/cart" }] },
               { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
             ]}
             copyrightText="© 2025 Golden Crust Bakery"

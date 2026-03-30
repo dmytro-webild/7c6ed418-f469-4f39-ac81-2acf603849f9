@@ -62,7 +62,7 @@ export default function LandingPage() {
           price: "$8.00",
           rating: 5,
           reviewCount: "50",
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=6",
         },
         {
           id: "m2",
@@ -71,7 +71,7 @@ export default function LandingPage() {
           price: "$3.50",
           rating: 5,
           reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg?_wi=2",
         },
       ]}
     />
@@ -89,13 +89,13 @@ export default function LandingPage() {
           id: 1,
           title: "Sourcing",
           description: "We pick organic ingredients.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg?_wi=1",
         },
         {
           id: 2,
           title: "Crafting",
           description: "Hand-kneaded dough.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg?_wi=2",
         },
       ]}
     />

@@ -67,7 +67,7 @@ export default function LandingPage() {
           content: "Contact us directly via our phone number for catering.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=1"
       mediaAnimation="slide-up"
       title="Common Questions"
       description="Have inquiries? We're here to help."
@@ -87,13 +87,13 @@ export default function LandingPage() {
           id: 1,
           title: "Location",
           description: "123 Bakery St, Flour City",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=2",
         },
         {
           id: 2,
           title: "Hours",
           description: "Mon-Sat: 7am - 6pm",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=3",
         },
       ]}
     />

@@ -3,37 +3,38 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import AboutMetric from '@/components/sections/about/AboutMetric';
+import SplitAbout from '@/components/sections/about/SplitAbout';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
-import { Users, BookOpen, Clock } from "lucide-react";
 
 export default function AboutPage() {
   return (
     <ThemeProvider>
       <ReactLenis root>
         <NavbarStyleApple
-          brandName="Golden Crust Bakery"
-          navItems={[
-            { name: "Home", id: "/" },
-            { name: "Menu", id: "/menu" },
-            { name: "About", id: "/about" },
-            { name: "Contact", id: "/contact" },
+            brandName="Golden Crust Bakery"
+            navItems={[
+              { name: "Home", id: "/" },
+              { name: "Categories", id: "/categories" },
+              { name: "Bestsellers", id: "/bestsellers" },
+              { name: "About", id: "/about" },
+              { name: "Contact", id: "/contact" },
+            ]}
+        />
+        <SplitAbout
+          title="About Golden Crust"
+          description="We are a family-owned bakery dedicated to the art of traditional baking. Our mission is to provide fresh, wholesome bread and pastries to our community using locally sourced, organic ingredients."
+          textboxLayout="default"
+          bulletPoints={[
+            { title: "Local Sourced", description: "Ingredients from local farmers." },
+            { title: "Handmade Daily", description: "Baked fresh every single morning." }
           ]}
         />
-        <AboutMetric
-          title="About Our Bakery"
-          metrics={[
-            { icon: Users, label: "Years of Experience", value: "15+" },
-            { icon: BookOpen, label: "Artisan Recipes", value: "50+" },
-            { icon: Clock, label: "Baked Daily", value: "24/7" }
-          ]}
-          metricsAnimation="slide-up"
-        />
-        <FooterBaseCard 
-          columns={[
-            { title: "Navigation", items: [{ label: "Home", href: "/" }, { label: "Menu", href: "/menu" }] },
-            { title: "Company", items: [{ label: "About", href: "/about" }, { label: "Contact", href: "/contact" }] }
-          ]}
+        <FooterBaseCard
+            logoText="Golden Crust Bakery"
+            columns={[
+              { title: "Bakery", items: [{ label: "Categories", href: "/categories" }, { label: "Bestsellers", href: "/bestsellers" }, { label: "About", href: "/about" }] },
+              { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
+            ]}
         />
       </ReactLenis>
     </ThemeProvider>

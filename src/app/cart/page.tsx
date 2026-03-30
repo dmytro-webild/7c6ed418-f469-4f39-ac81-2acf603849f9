@@ -6,13 +6,13 @@ import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
 export default function CartPage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="rounded" contentWidth="medium" sizing="medium" background="circleGradient" cardStyle="glass-elevated" primaryButtonStyle="gradient" secondaryButtonStyle="glass" headingFontWeight="normal">
       <div id="nav" data-section="nav">
         <NavbarStyleApple
           brandName="Golden Crust Bakery"
           navItems={[
             { name: "Home", id: "/" },
-            { name: "Menu", id: "/menu" },
+            { name: "Categories", id: "/categories" },
             { name: "About", id: "/about" },
             { name: "Contact", id: "/contact" },
             { name: "Cart", id: "/cart" },
@@ -26,14 +26,6 @@ export default function CartPage() {
           <div className="md:col-span-2 p-6 rounded-2xl border border-border bg-card">
              <p className="text-muted-foreground">Your cart is currently empty. Start adding delicious treats from our menu!</p>
           </div>
-          <div className="p-6 rounded-2xl border border-border bg-card h-fit">
-            <h2 className="text-xl font-semibold mb-4">Checkout Options</h2>
-            <div className="space-y-4">
-              <button className="w-full py-3 bg-primary text-primary-foreground rounded-lg font-medium hover:opacity-90">Pay via UPI</button>
-              <button className="w-full py-3 bg-secondary text-secondary-foreground rounded-lg font-medium hover:opacity-90">Credit/Debit Card</button>
-              <button className="w-full py-3 border border-border rounded-lg font-medium hover:bg-accent">Cash on Delivery (COD)</button>
-            </div>
-          </div>
         </div>
       </main>
 
@@ -41,7 +33,7 @@ export default function CartPage() {
         <FooterBaseCard
           logoText="Golden Crust Bakery"
           columns={[
-            { title: "Bakery", items: [{ label: "Order Online", href: "/menu" }, { label: "Gallery", href: "/#testimonials" }, { label: "Cart", href: "/cart" }] },
+            { title: "Bakery", items: [{ label: "Home", href: "/" }, { label: "Cart", href: "/cart" }] },
             { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
           ]}
           copyrightText="© 2025 Golden Crust Bakery"

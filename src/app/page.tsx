@@ -7,7 +7,6 @@ import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarou
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import PricingCardTwo from '@/components/sections/pricing/PricingCardTwo';
 
 export default function LandingPage() {
   return (
@@ -29,8 +28,8 @@ export default function LandingPage() {
             brandName="Golden Crust Bakery"
             navItems={[
               { name: "Home", id: "/" },
-              { name: "Menu", id: "/products" },
-              { name: "Gallery", id: "/gallery" },
+              { name: "Menu", id: "/menu" },
+              { name: "About", id: "/about" },
               { name: "Contact", id: "/contact" },
             ]}
           />
@@ -42,8 +41,7 @@ export default function LandingPage() {
             title="Warmth in Every Bite"
             description="Artisan breads, decadent cakes, and delicate pastries baked daily with the finest local ingredients."
             buttons={[
-              { text: "Order Now", href: "/products" },
-              { text: "View Gallery", href: "/gallery" },
+              { text: "Order Now", href: "/menu" },
             ]}
             mediaItems={[
               { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Fresh bread selection" },
@@ -89,8 +87,8 @@ export default function LandingPage() {
           <FooterBaseCard
             logoText="Golden Crust Bakery"
             columns={[
-              { title: "Bakery", items: [{ label: "Order Online", href: "/products" }, { label: "Gallery", href: "/gallery" }] },
-              { title: "Contact", items: [{ label: "Order Tracking", href: "#" }, { label: "Support", href: "/contact" }] }
+              { title: "Bakery", items: [{ label: "Order Online", href: "/menu" }, { label: "Gallery", href: "/#testimonials" }] },
+              { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
             ]}
             copyrightText="© 2025 Golden Crust Bakery"
           />

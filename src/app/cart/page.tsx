@@ -10,7 +10,7 @@ export default function CartPage() {
   const [paymentMethod, setPaymentMethod] = useState('COD');
 
   return (
-    <ThemeProvider>
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="rounded" contentWidth="medium" sizing="medium" background="circleGradient" cardStyle="glass-elevated" primaryButtonStyle="gradient" secondaryButtonStyle="glass" headingFontWeight="normal">
       <ReactLenis root>
         <NavbarStyleApple brandName="Golden Crust Bakery" navItems={[{name: "Home", id: "/"}, {name: "Contact", id: "/contact"}, {name: "Cart", id: "/cart"}]} />
         <main className="py-20 px-6 max-w-4xl mx-auto">
@@ -46,7 +46,9 @@ export default function CartPage() {
             </div>
           </div>
         </main>
-        <FooterBaseCard columns={[]} logoText="Golden Crust Bakery" />
+        <div id="footer" data-section="footer">
+          <FooterBaseCard columns={[{ title: "Links", items: [{ label: "Home", href: "/" }] }]} logoText="Golden Crust Bakery" />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

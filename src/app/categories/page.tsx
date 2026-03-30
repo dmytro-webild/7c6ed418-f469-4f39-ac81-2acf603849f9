@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
-import FooterBaseCard from '@/components/sections/footer/sections/footer/FooterBaseCard';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
 export default function CategoriesPage() {
   const categories = [
@@ -14,11 +14,17 @@ export default function CategoriesPage() {
   ];
 
   return (
-    <ThemeProvider borderRadius="pill" contentWidth="mediumSmall" sizing="medium" background="blurBottom" cardStyle="glass-elevated" primaryButtonStyle="diagonal-gradient" secondaryButtonStyle="solid" headingFontWeight="normal">
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="pill" contentWidth="mediumSmall" sizing="medium" background="blurBottom" cardStyle="glass-elevated" primaryButtonStyle="diagonal-gradient" secondaryButtonStyle="solid" headingFontWeight="normal">
       <ReactLenis root>
-        <NavbarStyleApple brandName="Golden Crust Bakery" navItems={[{name: "Home", id: "/"}, {name: "Categories", id: "/categories"}, {name: "Bestsellers", id: "/bestsellers"}]} />
-        <ProductCardTwo animationType="slide-up" textboxLayout="default" gridVariant="uniform-all-items-equal" title="Our Categories" description="Explore our curated collections of artisanal bakes." products={categories} />
-        <FooterBaseCard logoText="Golden Crust Bakery" columns={[{ title: "Bakery", items: [{ label: "Home", href: "/" }, { label: "Categories", href: "/categories" }] }]} />
+        <div id="nav" data-section="nav">
+            <NavbarStyleApple brandName="Golden Crust Bakery" navItems={[{name: "Home", id: "/"}, {name: "Categories", id: "/categories"}, {name: "Bestsellers", id: "/bestsellers"}]} />
+        </div>
+        <div id="products" data-section="products">
+            <ProductCardTwo animationType="slide-up" textboxLayout="default" gridVariant="uniform-all-items-equal" title="Our Categories" description="Explore our curated collections of artisanal bakes." products={categories} useInvertedBackground={false} />
+        </div>
+        <div id="footer" data-section="footer">
+            <FooterBaseCard logoText="Golden Crust Bakery" columns={[{ title: "Bakery", items: [{ label: "Home", href: "/" }, { label: "Categories", href: "/categories" }] }]} />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

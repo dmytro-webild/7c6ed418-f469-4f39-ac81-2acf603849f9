@@ -97,8 +97,8 @@ export default function LandingPage() {
               title="Our Pricing"
               description="Choose the plan that fits your needs."
               plans={[
-                { name: "Basic", price: "$10", features: ["Bread", "Pastry"] },
-                { name: "Premium", price: "$20", features: ["Cakes", "Delivery"] }
+                { title: "Basic", price: "$10", features: ["Bread", "Pastry"] },
+                { title: "Premium", price: "$20", features: ["Cakes", "Delivery"] }
               ]}
             />
         </div>

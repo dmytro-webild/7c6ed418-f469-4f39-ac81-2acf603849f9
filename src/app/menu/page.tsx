@@ -2,147 +2,63 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import FeatureCardSeven from '@/components/sections/feature/FeatureCardSeven';
-import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
-export default function LandingPage() {
+const menuItems = [
+  { id: "1", name: "Sourdough Boule", price: "$8.00", imageSrc: "http://img.b2bpic.net/free-photo/sourdough-bread-table_23-2148455823.jpg", brand: "Bread" },
+  { id: "2", name: "Croissant", price: "$3.50", imageSrc: "http://img.b2bpic.net/free-photo/croissant_1203-2415.jpg", brand: "Pastry" },
+  { id: "3", name: "Pain au Chocolat", price: "$4.00", imageSrc: "http://img.b2bpic.net/free-photo/chocolate-croissants_1147-300.jpg", brand: "Pastry" },
+  { id: "4", name: "Blueberry Muffin", price: "$3.00", imageSrc: "http://img.b2bpic.net/free-photo/muffin-blueberry_144627-14264.jpg", brand: "Pastry" },
+  { id: "5", name: "Cinnamon Roll", price: "$4.50", imageSrc: "http://img.b2bpic.net/free-photo/cinnamon-rolls_144627-13350.jpg", brand: "Pastry" },
+  { id: "6", name: "Baguette", price: "$4.00", imageSrc: "http://img.b2bpic.net/free-photo/baguette-bread_1147-386.jpg", brand: "Bread" },
+  { id: "7", name: "Cheese Danish", price: "$4.00", imageSrc: "http://img.b2bpic.net/free-photo/danish-pastry_144627-13348.jpg", brand: "Pastry" },
+  { id: "8", name: "Rye Bread", price: "$7.00", imageSrc: "http://img.b2bpic.net/free-photo/rye-bread_144627-13540.jpg", brand: "Bread" },
+  { id: "9", name: "Macaron Assortment", price: "$12.00", imageSrc: "http://img.b2bpic.net/free-photo/macarons-assortment_144627-13511.jpg", brand: "Treat" },
+  { id: "10", name: "Lemon Tart", price: "$5.00", imageSrc: "http://img.b2bpic.net/free-photo/lemon-tart_144627-13410.jpg", brand: "Treat" },
+  { id: "11", name: "Chocolate Eclair", price: "$4.50", imageSrc: "http://img.b2bpic.net/free-photo/eclair_144627-13310.jpg", brand: "Treat" },
+  { id: "12", name: "Focaccia", price: "$6.00", imageSrc: "http://img.b2bpic.net/free-photo/focaccia_144627-13420.jpg", brand: "Bread" },
+  { id: "13", name: "Almond Croissant", price: "$4.50", imageSrc: "http://img.b2bpic.net/free-photo/almond-croissant_144627-13360.jpg", brand: "Pastry" },
+  { id: "14", name: "Carrot Cake Slice", price: "$5.50", imageSrc: "http://img.b2bpic.net/free-photo/carrot-cake_144627-13450.jpg", brand: "Treat" },
+  { id: "15", name: "Whole Wheat Loaf", price: "$6.50", imageSrc: "http://img.b2bpic.net/free-photo/whole-wheat-bread_144627-13320.jpg", brand: "Bread" },
+  { id: "16", name: "Scone", price: "$3.50", imageSrc: "http://img.b2bpic.net/free-photo/scone_144627-13370.jpg", brand: "Pastry" },
+  { id: "17", name: "Banana Bread", price: "$5.00", imageSrc: "http://img.b2bpic.net/free-photo/banana-bread_144627-13380.jpg", brand: "Bread" },
+  { id: "18", name: "Cookie", price: "$2.50", imageSrc: "http://img.b2bpic.net/free-photo/cookie_144627-13390.jpg", brand: "Treat" },
+  { id: "19", name: "Brioche", price: "$5.00", imageSrc: "http://img.b2bpic.net/free-photo/brioche_144627-13400.jpg", brand: "Bread" },
+  { id: "20", name: "Berry Tart", price: "$6.00", imageSrc: "http://img.b2bpic.net/free-photo/berry-tart_144627-13430.jpg", brand: "Treat" },
+];
+
+export default function MenuPage() {
   return (
-    <ThemeProvider
-        defaultButtonVariant="shift-hover"
-        defaultTextAnimation="entrance-slide"
-        borderRadius="pill"
-        contentWidth="mediumSmall"
-        sizing="medium"
-        background="blurBottom"
-        cardStyle="glass-elevated"
-        primaryButtonStyle="diagonal-gradient"
-        secondaryButtonStyle="solid"
-        headingFontWeight="normal"
-    >
+    <ThemeProvider>
       <ReactLenis root>
-  <div id="nav" data-section="nav">
-      <NavbarStyleApple
-      navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Menu",
-          id: "/menu",
-        },
-        {
-          name: "About",
-          id: "/about",
-        },
-        {
-          name: "Contact",
-          id: "/contact",
-        },
-      ]}
-      brandName="Golden Crust Bakery"
-    />
-  </div>
-
-  <div id="product" data-section="product">
-      <ProductCardTwo
-      animationType="slide-up"
-      textboxLayout="default"
-      gridVariant="uniform-all-items-equal"
-      useInvertedBackground={false}
-      title="Our Full Collection"
-      description="Indulge in our full range of artisan goods."
-      products={[
-        {
-          id: "m1",
-          brand: "Bakery",
-          name: "Sourdough Bread",
-          price: "$8.00",
-          rating: 5,
-          reviewCount: "50",
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=6",
-        },
-        {
-          id: "m2",
-          brand: "Bakery",
-          name: "Croissant",
-          price: "$3.50",
-          rating: 5,
-          reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg?_wi=2",
-        },
-      ]}
-    />
-  </div>
-
-  <div id="feature" data-section="feature">
-      <FeatureCardSeven
-      animationType="slide-up"
-      textboxLayout="default"
-      useInvertedBackground={false}
-      title="Baking Process"
-      description="From local farms to our oven."
-      features={[
-        {
-          id: 1,
-          title: "Sourcing",
-          description: "We pick organic ingredients.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg?_wi=1",
-        },
-        {
-          id: 2,
-          title: "Crafting",
-          description: "Hand-kneaded dough.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-kneading-dough-kitchen-counter_23-2147883573.jpg?_wi=2",
-        },
-      ]}
-    />
-  </div>
-
-  <div id="footer" data-section="footer">
-      <FooterBaseCard
-      logoText="Golden Crust Bakery"
-      columns={[
-        {
-          title: "Menu",
-          items: [
-            {
-              label: "Cakes",
-              href: "/menu",
-            },
-            {
-              label: "Pastries",
-              href: "/menu",
-            },
-            {
-              label: "Breads",
-              href: "/menu",
-            },
-          ],
-        },
-        {
-          title: "Support",
-          items: [
-            {
-              label: "Contact",
-              href: "/contact",
-            },
-            {
-              label: "Order Tracking",
-              href: "#",
-            },
-            {
-              label: "About Us",
-              href: "/about",
-            },
-          ],
-        },
-      ]}
-      copyrightText="© 2025 Golden Crust Bakery"
-    />
-  </div>
+        <NavbarStyleApple
+          brandName="Golden Crust Bakery"
+          navItems={[
+            { name: "Home", id: "/" },
+            { name: "Menu", id: "/menu" },
+            { name: "About", id: "/about" },
+          ]}
+        />
+        <div className="pt-24 pb-12">
+          <ProductCardTwo
+            title="Our Bakery Menu"
+            description="Discover our wide selection of artisanal breads, delicate pastries, and sweet treats, all baked fresh daily in our ovens."
+            gridVariant="four-items-2x2-equal-grid"
+            animationType="slide-up"
+            textboxLayout="default"
+            products={menuItems}
+            className="bg-pastel-pink/10"
+          />
+        </div>
+        <FooterBaseCard
+          logoText="Golden Crust Bakery"
+          columns={[
+            { title: "Menu", items: [{ label: "Cakes", href: "/menu" }, { label: "Pastries", href: "/menu" }, { label: "Breads", href: "/menu" }] },
+            { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "Order Tracking", href: "#" }, { label: "About Us", href: "/about" }] }
+          ]}
+        />
       </ReactLenis>
     </ThemeProvider>
   );

@@ -2,12 +2,11 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
-import FeatureCardSeven from '@/components/sections/feature/FeatureCardSeven';
-import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
+import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
-export default function LandingPage() {
+export default function ContactPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="shift-hover"
@@ -22,125 +21,35 @@ export default function LandingPage() {
         headingFontWeight="normal"
     >
       <ReactLenis root>
-  <div id="nav" data-section="nav">
-      <NavbarStyleApple
-      navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Menu",
-          id: "/menu",
-        },
-        {
-          name: "About",
-          id: "/about",
-        },
-        {
-          name: "Contact",
-          id: "/contact",
-        },
-      ]}
-      brandName="Golden Crust Bakery"
-    />
-  </div>
-
-  <div id="faq-section" data-section="faq-section">
-      <FaqSplitMedia
-      textboxLayout="split"
-      useInvertedBackground={true}
-      faqs={[
-        {
-          id: "q1",
-          title: "Do you offer delivery?",
-          content: "Yes, we offer delivery within a 5-mile radius.",
-        },
-        {
-          id: "q2",
-          title: "Are your goods organic?",
-          content: "We prioritize organic flour and high-quality ingredients.",
-        },
-        {
-          id: "q3",
-          title: "How do I place bulk orders?",
-          content: "Contact us directly via our phone number for catering.",
-        },
-      ]}
-      imageSrc="http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=1"
-      mediaAnimation="slide-up"
-      title="Common Questions"
-      description="Have inquiries? We're here to help."
-      faqsAnimation="blur-reveal"
-    />
-  </div>
-
-  <div id="feature" data-section="feature">
-      <FeatureCardSeven
-      animationType="slide-up"
-      textboxLayout="default"
-      useInvertedBackground={false}
-      title="Visit Us"
-      description="Stop by our storefront for a warm experience."
-      features={[
-        {
-          id: 1,
-          title: "Location",
-          description: "123 Bakery St, Flour City",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=2",
-        },
-        {
-          id: 2,
-          title: "Hours",
-          description: "Mon-Sat: 7am - 6pm",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-chocolate-dessert_114579-4327.jpg?_wi=3",
-        },
-      ]}
-    />
-  </div>
-
-  <div id="footer" data-section="footer">
-      <FooterBaseCard
-      logoText="Golden Crust Bakery"
-      columns={[
-        {
-          title: "Menu",
-          items: [
-            {
-              label: "Cakes",
-              href: "/menu",
-            },
-            {
-              label: "Pastries",
-              href: "/menu",
-            },
-            {
-              label: "Breads",
-              href: "/menu",
-            },
-          ],
-        },
-        {
-          title: "Support",
-          items: [
-            {
-              label: "Contact",
-              href: "/contact",
-            },
-            {
-              label: "Order Tracking",
-              href: "#",
-            },
-            {
-              label: "About Us",
-              href: "/about",
-            },
-          ],
-        },
-      ]}
-      copyrightText="© 2025 Golden Crust Bakery"
-    />
-  </div>
+        <NavbarStyleApple
+            brandName="Golden Crust Bakery"
+            navItems={[
+              { name: "Home", id: "/" },
+              { name: "About", id: "/about" },
+              { name: "Contact", id: "/contact" },
+            ]}
+          />
+        <div style={{ paddingTop: "100px", paddingBottom: "100px" }}>
+            <ContactSplitForm
+                title="Get in Touch"
+                description="We'd love to hear from you. Whether you have a question about our menu or want to discuss a custom order, we're here to help."
+                inputs={[
+                    { name: "name", type: "text", placeholder: "Your Name" },
+                    { name: "email", type: "email", placeholder: "Your Email" }
+                ]}
+                textarea={{ name: "message", placeholder: "Tell us about your order or question..." }}
+                imageSrc="http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg"
+                mediaAnimation="slide-up"
+            />
+        </div>
+        <FooterBaseCard
+            logoText="Golden Crust Bakery"
+            columns={[
+              { title: "Menu", items: [{ label: "Cakes", href: "/menu" }, { label: "Pastries", href: "/menu" }, { label: "Breads", href: "/menu" }] },
+              { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "Order Tracking", href: "#" }, { label: "About Us", href: "/about" }] }
+            ]}
+            copyrightText="© 2025 Golden Crust Bakery"
+          />
       </ReactLenis>
     </ThemeProvider>
   );

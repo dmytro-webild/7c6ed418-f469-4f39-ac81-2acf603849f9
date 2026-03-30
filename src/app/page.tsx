@@ -44,9 +44,9 @@ export default function LandingPage() {
               { text: "Order Now", href: "/menu" },
             ]}
             mediaItems={[
-              { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Fresh bread selection" },
-              { imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg", imageAlt: "Pastry counter" },
-              { imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg", imageAlt: "Cake display" },
+              { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=2", imageAlt: "Fresh bread selection" },
+              { imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg?_wi=1", imageAlt: "Pastry counter" },
+              { imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg?_wi=1", imageAlt: "Cake display" },
             ]}
           />
         </div>
@@ -60,8 +60,8 @@ export default function LandingPage() {
             title="Online Ordering"
             description="Browse our daily selection and order your favorites for pickup or delivery."
             products={[
-              { id: "1", name: "Chocolate Truffle Cake", price: "$25.00", rating: 5, reviewCount: "120", imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg", brand: "Bakery" },
-              { id: "2", name: "Black Forest Cake", price: "$22.00", rating: 5, reviewCount: "95", imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg", brand: "Bakery" },
+              { id: "1", name: "Chocolate Truffle Cake", price: "$25.00", rating: 5, reviewCount: "120", imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg?_wi=2", brand: "Bakery" },
+              { id: "2", name: "Black Forest Cake", price: "$22.00", rating: 5, reviewCount: "95", imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg?_wi=2", brand: "Bakery" },
               { id: "3", name: "Red Velvet Cake", price: "$28.00", rating: 5, reviewCount: "150", imageSrc: "http://img.b2bpic.net/free-photo/half-top-view-red-raspberry-cake-baked-delicious-inside-plate-pink-desk_140725-49570.jpg", brand: "Bakery" },
               { id: "4", name: "Vanilla Cream Cake", price: "$20.00", rating: 4, reviewCount: "80", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-cake-concept_23-2148801159.jpg", brand: "Bakery" },
             ]}
@@ -76,7 +76,7 @@ export default function LandingPage() {
             title="Our Gallery"
             description="A glimpse into the heart of our kitchen and our daily creations."
             testimonials={[
-              { id: "1", name: "Artisan Breads", handle: "Golden Crust", testimonial: "Freshly baked every morning.", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg" },
+              { id: "1", name: "Artisan Breads", handle: "Golden Crust", testimonial: "Freshly baked every morning.", imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=3" },
               { id: "2", name: "Pastry Showcase", handle: "Golden Crust", testimonial: "Delicate textures and rich flavors.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg" },
               { id: "3", name: "Cake Perfection", handle: "Golden Crust", testimonial: "Crafted for special moments.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-cake-slice-with-cream-fresh-apricots-inside-pink-plate-light-desk_140725-20416.jpg" },
             ]}

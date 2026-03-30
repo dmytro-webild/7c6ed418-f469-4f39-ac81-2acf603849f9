@@ -28,22 +28,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Menu",
-          id: "/menu",
-        },
-        {
-          name: "About",
-          id: "/about",
-        },
-        {
-          name: "Contact",
-          id: "/contact",
-        },
+        { name: "Home", id: "/" },
+        { name: "Menu", id: "/menu" },
+        { name: "About", id: "/about" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="Golden Crust Bakery"
     />
@@ -51,42 +39,19 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
-      background={{
-        variant: "gradient-bars",
-      }}
+      background={{ variant: "gradient-bars" }}
       title="Freshly Baked Happiness Every Day"
       description="Artisan breads, decadent cakes, and delicate pastries baked with love, using the finest local ingredients."
       buttons={[
-        {
-          text: "Order Now",
-          href: "/menu",
-        },
-        {
-          text: "View Menu",
-          href: "/menu",
-        },
+        { text: "Order Now", href: "/menu" },
+        { text: "View Menu", href: "/menu" },
       ]}
       mediaItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=1",
-          imageAlt: "Fresh bread selection",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=2",
-          imageAlt: "Pastry counter closeup",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=3",
-          imageAlt: "Cake display aesthetic",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=4",
-          imageAlt: "Artisan bakery scene",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=5",
-          imageAlt: "Golden crust bread",
-        },
+        { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Fresh bread selection" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Pastry counter closeup" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Cake display aesthetic" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Artisan bakery scene" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg", imageAlt: "Golden crust bread" },
       ]}
     />
   </div>
@@ -98,51 +63,11 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={false}
       products={[
-        {
-          id: "1",
-          name: "Chocolate Truffle Cake",
-          price: "$25.00",
-          rating: 5,
-          reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg",
-          brand: "Bakery",
-        },
-        {
-          id: "2",
-          name: "Black Forest Cake",
-          price: "$22.00",
-          rating: 5,
-          reviewCount: "95",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg",
-          brand: "Bakery",
-        },
-        {
-          id: "3",
-          name: "Red Velvet Cake",
-          price: "$28.00",
-          rating: 5,
-          reviewCount: "150",
-          imageSrc: "http://img.b2bpic.net/free-photo/half-top-view-red-raspberry-cake-baked-delicious-inside-plate-pink-desk_140725-49570.jpg",
-          brand: "Bakery",
-        },
-        {
-          id: "4",
-          name: "Vanilla Cream Cake",
-          price: "$20.00",
-          rating: 4,
-          reviewCount: "80",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-cake-concept_23-2148801159.jpg",
-          brand: "Bakery",
-        },
-        {
-          id: "5",
-          name: "Pineapple Cake",
-          price: "$21.00",
-          rating: 4,
-          reviewCount: "65",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-cake-slice-with-cream-fresh-apricots-inside-pink-plate-light-desk_140725-20416.jpg",
-          brand: "Bakery",
-        },
+        { id: "1", name: "Chocolate Truffle Cake", price: "$25.00", rating: 5, reviewCount: "120", imageSrc: "http://img.b2bpic.net/free-photo/top-view-chocolate-dessert-table_23-2148622288.jpg", brand: "Bakery" },
+        { id: "2", name: "Black Forest Cake", price: "$22.00", rating: 5, reviewCount: "95", imageSrc: "http://img.b2bpic.net/free-photo/side-close-up-view-cake-appetizing-cake-with-chocolate-sauces-plate_140725-73968.jpg", brand: "Bakery" },
+        { id: "3", name: "Red Velvet Cake", price: "$28.00", rating: 5, reviewCount: "150", imageSrc: "http://img.b2bpic.net/free-photo/half-top-view-red-raspberry-cake-baked-delicious-inside-plate-pink-desk_140725-49570.jpg", brand: "Bakery" },
+        { id: "4", name: "Vanilla Cream Cake", price: "$20.00", rating: 4, reviewCount: "80", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-delicious-cake-concept_23-2148801159.jpg", brand: "Bakery" },
+        { id: "5", name: "Pineapple Cake", price: "$21.00", rating: 4, reviewCount: "65", imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-cake-slice-with-cream-fresh-apricots-inside-pink-plate-light-desk_140725-20416.jpg", brand: "Bakery" },
       ]}
       title="Signature Treats"
       description="Our handpicked selection of bakery favorites."
@@ -151,44 +76,15 @@ export default function LandingPage() {
 
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardSix
+      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={true}
       testimonials={[
-        {
-          id: "1",
-          name: "Alice Green",
-          handle: "@alice",
-          testimonial: "Best pastries in town! Always fresh and delicious.",
-          imageSrc: "http://img.b2bpic.net/free-photo/teen-age-youth-style-self-expression-concept-portrait-positive-happy-teenage-girl-with-bob-pinkish-hairstyle-facial-piercing-relaxing-indoors_343059-3781.jpg?_wi=1",
-        },
-        {
-          id: "2",
-          name: "Bob Miller",
-          handle: "@bob",
-          testimonial: "Their cakes are incredible, truly handcrafted perfection.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-eating-piece-cake_171337-4068.jpg",
-        },
-        {
-          id: "3",
-          name: "Carla Swift",
-          handle: "@carla",
-          testimonial: "I visit every weekend for their artisan bread.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg?_wi=1",
-        },
-        {
-          id: "4",
-          name: "David Fox",
-          handle: "@david",
-          testimonial: "Amazing service and even better treats.",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-women-coffee-shop_23-2148263259.jpg",
-        },
-        {
-          id: "5",
-          name: "Elena Ross",
-          handle: "@elena",
-          testimonial: "Golden Crust never disappoints, absolute quality.",
-          imageSrc: "http://img.b2bpic.net/free-photo/teen-age-youth-style-self-expression-concept-portrait-positive-happy-teenage-girl-with-bob-pinkish-hairstyle-facial-piercing-relaxing-indoors_343059-3781.jpg?_wi=2",
-        },
+        { id: "1", name: "Alice Green", handle: "@alice", testimonial: "Best pastries in town! Always fresh and delicious.", imageSrc: "http://img.b2bpic.net/free-photo/teen-age-youth-style-self-expression-concept-portrait-positive-happy-teenage-girl-with-bob-pinkish-hairstyle-facial-piercing-relaxing-indoors_343059-3781.jpg" },
+        { id: "2", name: "Bob Miller", handle: "@bob", testimonial: "Their cakes are incredible, truly handcrafted perfection.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-woman-eating-piece-cake_171337-4068.jpg" },
+        { id: "3", name: "Carla Swift", handle: "@carla", testimonial: "I visit every weekend for their artisan bread.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg" },
+        { id: "4", name: "David Fox", handle: "@david", testimonial: "Amazing service and even better treats.", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-women-coffee-shop_23-2148263259.jpg" },
+        { id: "5", name: "Elena Ross", handle: "@elena", testimonial: "Golden Crust never disappoints, absolute quality.", imageSrc: "http://img.b2bpic.net/free-photo/teen-age-youth-style-self-expression-concept-portrait-positive-happy-teenage-girl-with-bob-pinkish-hairstyle-facial-piercing-relaxing-indoors_343059-3781.jpg" },
       ]}
       title="What Our Customers Say"
       description="See why our community loves our fresh bakes."
@@ -196,7 +92,7 @@ export default function LandingPage() {
   </div>
 
   <div id="legal" data-section="legal">
-      <LegalSection />
+      <LegalSection layout="default" title="Legal Terms" sections={[]} />
   </div>
 
   <div id="pricing" data-section="pricing">
@@ -204,6 +100,9 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
+      title="Our Pricing"
+      description="Choose the plan that fits your needs."
+      plans={[]}
     />
   </div>
 
@@ -212,37 +111,17 @@ export default function LandingPage() {
       logoText="Golden Crust Bakery"
       columns={[
         {
-          title: "Menu",
-          items: [
-            {
-              label: "Cakes",
-              href: "/menu",
-            },
-            {
-              label: "Pastries",
-              href: "/menu",
-            },
-            {
-              label: "Breads",
-              href: "/menu",
-            },
+          title: "Menu",          items: [
+            { label: "Cakes", href: "/menu" },
+            { label: "Pastries", href: "/menu" },
+            { label: "Breads", href: "/menu" },
           ],
         },
         {
-          title: "Support",
-          items: [
-            {
-              label: "Contact",
-              href: "/contact",
-            },
-            {
-              label: "Order Tracking",
-              href: "#",
-            },
-            {
-              label: "About Us",
-              href: "/about",
-            },
+          title: "Support",          items: [
+            { label: "Contact", href: "/contact" },
+            { label: "Order Tracking", href: "#" },
+            { label: "About Us", href: "/about" },
           ],
         },
       ]}

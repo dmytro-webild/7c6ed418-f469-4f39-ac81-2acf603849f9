@@ -44,6 +44,7 @@ export default function MenuPage() {
             textboxLayout="default"
             products={menuItems}
             className="bg-pastel-pink/10"
+            useInvertedBackground={false}
           />
         </div>
         <FooterBaseCard

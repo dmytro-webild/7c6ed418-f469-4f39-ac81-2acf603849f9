@@ -3,13 +3,13 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
+import ProductCardFour from '@/components/sections/product/ProductCardFour';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
 const menuItems = [
-  { id: "1", name: "Sourdough Boule", price: "$8.00", imageSrc: "http://img.b2bpic.net/free-photo/sourdough-bread-table_23-2148455823.jpg", brand: "Bread", rating: 5, reviewCount: "12" },
-  { id: "2", name: "Croissant", price: "$3.50", imageSrc: "http://img.b2bpic.net/free-photo/croissant_1203-2415.jpg", brand: "Pastry", rating: 5, reviewCount: "8" },
-  { id: "3", name: "Pain au Chocolat", price: "$4.00", imageSrc: "http://img.b2bpic.net/free-photo/chocolate-croissants_1147-300.jpg", brand: "Pastry", rating: 4, reviewCount: "15" },
+  { id: "1", name: "Sourdough Boule", price: "$8.00", variant: "Bread", imageSrc: "http://img.b2bpic.net/free-photo/sourdough-bread-table_23-2148455823.jpg" },
+  { id: "2", name: "Croissant", price: "$3.50", variant: "Pastry", imageSrc: "http://img.b2bpic.net/free-photo/croissant_1203-2415.jpg" },
+  { id: "3", name: "Pain au Chocolat", price: "$4.00", variant: "Pastry", imageSrc: "http://img.b2bpic.net/free-photo/chocolate-croissants_1147-300.jpg" },
 ];
 
 export default function MenuPage() {
@@ -33,17 +33,17 @@ export default function MenuPage() {
             { name: "Home", id: "/" },
             { name: "Menu", id: "/menu" },
             { name: "About", id: "/about" },
+            { name: "Contact", id: "/contact" },
           ]}
         />
         <div className="pt-24 pb-12">
-          <ProductCardTwo
+          <ProductCardFour
             title="Our Bakery Menu"
             description="Discover our wide selection of artisanal breads, delicate pastries, and sweet treats, all baked fresh daily in our ovens."
-            gridVariant="four-items-2x2-equal-grid"
+            gridVariant="uniform-all-items-equal"
             animationType="slide-up"
             textboxLayout="default"
             products={menuItems}
-            className="bg-pastel-pink/10"
             useInvertedBackground={false}
           />
         </div>
@@ -51,7 +51,7 @@ export default function MenuPage() {
           logoText="Golden Crust Bakery"
           columns={[
             { title: "Menu", items: [{ label: "Cakes", href: "/menu" }, { label: "Pastries", href: "/menu" }, { label: "Breads", href: "/menu" }] },
-            { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "Order Tracking", href: "#" }, { label: "About Us", href: "/about" }] }
+            { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "About Us", href: "/about" }] }
           ]}
         />
       </ReactLenis>

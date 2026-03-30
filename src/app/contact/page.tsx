@@ -40,6 +40,7 @@ export default function ContactPage() {
                 textarea={{ name: "message", placeholder: "Tell us about your order or question..." }}
                 imageSrc="http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg"
                 mediaAnimation="slide-up"
+                useInvertedBackground={false}
             />
         </div>
         <FooterBaseCard

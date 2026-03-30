@@ -7,7 +7,6 @@ import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarou
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import LegalSection from '@/components/legal/LegalSection';
 import PricingCardTwo from '@/components/sections/pricing/PricingCardTwo';
 
 export default function LandingPage() {
@@ -90,10 +89,6 @@ export default function LandingPage() {
           />
         </div>
 
-        <div id="legal" data-section="legal">
-           <LegalSection title="Legal Terms" />
-        </div>
-
         <div id="pricing" data-section="pricing">
             <PricingCardTwo
               animationType="slide-up"
@@ -101,6 +96,10 @@ export default function LandingPage() {
               useInvertedBackground={false}
               title="Our Pricing"
               description="Choose the plan that fits your needs."
+              plans={[
+                { title: "Basic", price: "$10", features: ["Bread", "Pastry"] },
+                { title: "Premium", price: "$20", features: ["Cakes", "Delivery"] }
+              ]}
             />
         </div>
 

@@ -8,7 +8,7 @@ import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 
 export default function CategoriesPage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="rounded" contentWidth="medium" sizing="medium" background="circleGradient" cardStyle="glass-elevated" primaryButtonStyle="gradient" secondaryButtonStyle="glass" headingFontWeight="normal">
       <ReactLenis root>
         <NavbarStyleApple
             brandName="Golden Crust Bakery"
@@ -20,26 +20,31 @@ export default function CategoriesPage() {
               { name: "Contact", id: "/contact" },
             ]}
         />
-        <FeatureCardTwentySeven
-          title="Our Categories"
-          description="Explore our diverse range of handcrafted bakery items."
-          textboxLayout="default"
-          gridVariant="uniform-all-items-equal"
-          animationType="slide-up"
-          features={[
-            { id: "cat1", title: "Artisan Breads", description: "Sourdough, ciabatta, and rustic loaves." },
-            { id: "cat2", title: "Cakes", description: "Celebration cakes for every occasion." },
-            { id: "cat3", title: "Pastries", description: "Flaky croissants and danishes." },
-            { id: "cat4", title: "Cookies & Treats", description: "Sweet bites perfect for snacks." }
-          ]}
-        />
-        <FooterBaseCard
-            logoText="Golden Crust Bakery"
-            columns={[
-              { title: "Bakery", items: [{ label: "Categories", href: "/categories" }, { label: "Bestsellers", href: "/bestsellers" }, { label: "About", href: "/about" }] },
-              { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
+        <div id="features" data-section="features">
+          <FeatureCardTwentySeven
+            title="Our Categories"
+            description="Explore our diverse range of handcrafted bakery items."
+            textboxLayout="default"
+            gridVariant="uniform-all-items-equal"
+            animationType="slide-up"
+            useInvertedBackground={false}
+            features={[
+              { id: "cat1", title: "Artisan Breads", description: "Sourdough, ciabatta, and rustic loaves." },
+              { id: "cat2", title: "Cakes", description: "Celebration cakes for every occasion." },
+              { id: "cat3", title: "Pastries", description: "Flaky croissants and danishes." },
+              { id: "cat4", title: "Cookies & Treats", description: "Sweet bites perfect for snacks." }
             ]}
-        />
+          />
+        </div>
+        <div id="footer" data-section="footer">
+          <FooterBaseCard
+              logoText="Golden Crust Bakery"
+              columns={[
+                { title: "Bakery", items: [{ label: "Categories", href: "/categories" }, { label: "Bestsellers", href: "/bestsellers" }, { label: "About", href: "/about" }] },
+                { title: "Contact", items: [{ label: "Support", href: "/contact" }] }
+              ]}
+          />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

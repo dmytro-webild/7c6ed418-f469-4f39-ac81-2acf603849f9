@@ -26,6 +26,7 @@ export default function AboutPage() {
             brandName="Golden Crust Bakery"
             navItems={[
               { name: "Home", id: "/" },
+              { name: "Menu", id: "/menu" },
               { name: "About", id: "/about" },
               { name: "Contact", id: "/contact" },
             ]}
@@ -46,7 +47,7 @@ export default function AboutPage() {
             logoText="Golden Crust Bakery"
             columns={[
               { title: "Menu", items: [{ label: "Cakes", href: "/menu" }, { label: "Pastries", href: "/menu" }, { label: "Breads", href: "/menu" }] },
-              { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "Order Tracking", href: "#" }, { label: "About Us", href: "/about" }] }
+              { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "About Us", href: "/about" }] }
             ]}
             copyrightText="© 2025 Golden Crust Bakery"
           />

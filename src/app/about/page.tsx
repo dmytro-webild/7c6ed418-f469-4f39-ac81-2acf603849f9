@@ -38,7 +38,7 @@ export default function AboutPage() {
                 title="Crafting Happiness"
                 description="Founded in 2010, Golden Crust Bakery started with a simple passion for high-quality, local ingredients and traditional baking techniques."
                 subdescription="Every loaf, pastry, and cake is handcrafted with love to ensure the most warm and inviting experience for our neighborhood."
-                imageSrc="http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg"
+                imageSrc="http://img.b2bpic.net/free-photo/buns-amidst-breakfast-food_23-2147798984.jpg?_wi=1"
                 mediaAnimation="slide-up"
                 useInvertedBackground={false}
             />
